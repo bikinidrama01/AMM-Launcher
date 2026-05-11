@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mainMenu>
+  <menuBar>
+    <subMenu id="amm_menu">
+      <label>AMM</label>
+      <insertBefore>help_menu</insertBefore>
+
+      <scriptItem id="amm_work_files">
+        <label>Work Files...</label>
+        <scriptCode><![CDATA[
+import sys
+for _m in ("amm_tools", "amm_ui"):
+    sys.modules.pop(_m, None)
+import amm_tools
+amm_tools.work_files()
+]]></scriptCode>
+      </scriptItem>
+
+      <scriptItem id="amm_save_increment">
+        <label>Save Increment</label>
+        <scriptCode><![CDATA[
+import sys
+sys.modules.pop("amm_tools", None)
+import amm_tools
+amm_tools.save_increment()
+]]></scriptCode>
+      </scriptItem>
+
+      <separatorItem/>
+
+      <scriptItem id="amm_reload_settings">
+        <label>Reload Shot Settings</label>
+        <scriptCode><![CDATA[
+import sys
+sys.modules.pop("amm_tools", None)
+import amm_tools
+amm_tools.reload_settings()
+]]></scriptCode>
+      </scriptItem>
+    </subMenu>
+  </menuBar>
+</mainMenu>

@@ -1,0 +1,29 @@
+{
+  "task_types": [
+    "script",
+    "conceptArt",
+    "storyboard",
+    "moodboard",
+    "graphic",
+    "animatic",
+    "modeling",
+    "texturing",
+    "lookdev",
+    "rigging",
+    "editing",
+    "matchmove",
+    "layout",
+    "animation",
+    "techAnim",
+    "groom",
+    "fx",
+    "simulation",
+    "lighting",
+    "rendering",
+    "shotSculpt",
+    "rotoscope",
+    "dmp",
+    "paint",
+    "compositing"
+  ]
+}

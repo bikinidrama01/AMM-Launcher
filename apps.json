@@ -1,0 +1,114 @@
+{
+  "apps": [
+    {
+      "name": "Houdini",
+      "icon": "C:/_Projects/Scripts/appLauncher/appicons/houdini.png",
+      "versions": [
+        {
+          "version": "20.5.278",
+          "path": "C:/Program Files/Side Effects Software/Houdini 20.5.278/bin/houdini.exe"
+        },
+        {
+          "version": "19.5.368",
+          "path": "C:/Program Files/Side Effects Software/Houdini 19.5.368/bin/houdini.exe"
+        },
+        {
+          "version": "18.5.596",
+          "path": "C:/Program Files/Side Effects Software/Houdini 18.5.596/bin/houdini.exe"
+        }
+      ]
+    },
+    {
+      "name": "Blender",
+      "icon": "C:/_Projects/Scripts/appLauncher/appicons/blender.png",
+      "versions": [
+        {
+          "version": "4.2",
+          "path": "C:/Program Files/Blender Foundation/Blender 4.2/blender.exe"
+        },
+        {
+          "version": "4.3",
+          "path": "C:/Program Files/Blender Foundation/Blender 4.3/blender.exe"
+        },
+        {
+          "version": "5.1",
+          "path": "C:/Program Files/Blender Foundation/Blender 5.1/blender.exe"
+        }
+      ]
+    },
+    {
+      "name": "Photoshop",
+      "icon": "C:/_Projects/Scripts/appLauncher/appicons/photoshop.png",
+      "versions": [
+        {
+          "version": "2024",
+          "path": "C:/Program Files/Adobe/Adobe Photoshop 2024/Photoshop.exe"
+        }
+      ]
+    },
+    {
+      "name": "Premiere Pro",
+      "icon": "C:/_Projects/Scripts/appLauncher/appicons/premiere.png",
+      "versions": [
+        {
+          "version": "2024",
+          "path": "C:/Program Files/Adobe/Adobe Premiere Pro 2024/Adobe Premiere Pro.exe"
+        },
+        {
+          "version": "2023",
+          "path": "C:/Program Files/Adobe/Adobe Premiere Pro 2023/Adobe Premiere Pro.exe"
+        }
+      ]
+    },
+    {
+      "name": "After Effects",
+      "icon": "C:/_Projects/Scripts/appLauncher/appicons/aftereffects.png",
+      "versions": [
+        {
+          "version": "2024",
+          "path": "C:/Program Files/Adobe/Adobe After Effects 2024/Support Files/AfterFX.exe"
+        }
+      ]
+    },
+    {
+      "name": "Maya",
+      "icon": "C:/_Projects/Scripts/appLauncher/appicons/maya.png",
+      "versions": [
+        {
+          "version": "2022",
+          "path": "C:\\Program Files\\Autodesk\\Maya2022\\bin\\maya.exe"
+        }
+      ]
+    },
+    {
+      "name": "Nuke",
+      "icon": "C:/_Projects/Scripts/appLauncher/appicons/nuke.png",
+      "versions": []
+    },
+    {
+      "name": "Illustrator",
+      "icon": "C:/_Projects/Scripts/appLauncher/appicons/illustrator.png",
+      "versions": []
+    },
+    {
+      "name": "Unreal",
+      "icon": "C:/_Projects/Scripts/appLauncher/appicons/unreal.png",
+      "versions": [
+        {
+          "version": "5.5",
+          "path": "C:\\Program Files\\Epic Games\\UE_5.5\\Engine\\Binaries\\Win64\\UnrealEditor.exe"
+        }
+      ]
+    },
+    {
+      "name": "PureRef",
+      "icon": "C:/_Projects/Scripts/appLauncher/appicons/pureref.png",
+      "versions": [
+        {
+          "version": "",
+          "path": "C:\\Program Files\\PureRef\\PureRef.exe"
+        }
+      ]
+    }
+  ]
+}
