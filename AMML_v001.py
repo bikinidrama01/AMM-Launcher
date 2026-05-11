@@ -7,3 +7,5 @@ from amml.main import main
 
 if __name__ == "__main__":
     main()
+
+    """tonny ganteng banget astaggfuryklkkahg"""
